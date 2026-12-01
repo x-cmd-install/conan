@@ -14,11 +14,11 @@ x install conan
 
 ## Code insight
 
-Total: **170,342** lines of code across **1117** files in the top 5 languages.
+Total: **170,791** lines of code across **1118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 170,270 | 7,436 | 24,117 | 1112 |
+| Python | 170,719 | 7,465 | 24,175 | 1113 |
 | MsBuild | 25 | 0 | 0 | 2 |
 | ForgeConfig | 12 | 0 | 1 | 1 |
 | Dockerfile | 11 | 0 | 0 | 1 |
@@ -26,7 +26,7 @@ Total: **170,342** lines of code across **1117** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.9 / 10**
+Overall score: **5.8 / 10**
 
 Lowest-scoring checks:
 
@@ -42,47 +42,47 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.34.0` (2026-10-28)
+- **Latest**: `2.35.0` (2026-11-30)
 - **Last commit**: 2026-11-30
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 9,567 · **Forks**: 1,142 · **Open issues**: 12,548 · **Contributors**: 449
+- **Stars**: 9,565 · **Forks**: 1,143 · **Open issues**: 12,549 · **Contributors**: 449
 
 ## Totals (cumulative)
 
-- **Releases**: 333 · **Merged PRs**: 6447 · **Open PRs**: 66 · **Closed issues**: 12152 · **Open issues**: 396 · **Commits**: 10073
+- **Releases**: 334 · **Merged PRs**: 6452 · **Open PRs**: 63 · **Closed issues**: 12156 · **Open issues**: 393 · **Commits**: 10080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 47 | 10 | 27 | 10 | 54 |
-| last60d | 2026-10-01 | 1 | 102 | 18 | 46 | 18 | 128 |
-| 90d | 2026-09-01 | 2 | 139 | 20 | 68 | 19 | 176 |
-| last180d | 2026-06-03 | 8 | 250 | 32 | 162 | 28 | 323 |
-| 360d | 2025-12-05 | 20 | 491 | 41 | 524 | 50 | 643 |
-| last720d | 2024-12-10 | 45 | 1028 | 56 | 1628 | 143 | 1406 |
+| 30d | 2026-11-01 | 1 | 52 | 7 | 30 | 8 | 64 |
+| last60d | 2026-10-02 | 2 | 106 | 14 | 50 | 15 | 138 |
+| 90d | 2026-09-02 | 3 | 143 | 17 | 71 | 16 | 186 |
+| last180d | 2026-06-04 | 9 | 253 | 29 | 163 | 25 | 333 |
+| 360d | 2025-12-06 | 21 | 496 | 38 | 527 | 47 | 653 |
+| last720d | 2024-12-11 | 45 | 1030 | 53 | 1630 | 139 | 1409 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [2.34.0-SHA-256.txt](https://github.com/conan-io/conan/releases/download/2.34.0/2.34.0-SHA-256.txt) | 1.1 KiB | `other` |
-| [2.34.0-SHA-256.txt.asc](https://github.com/conan-io/conan/releases/download/2.34.0/2.34.0-SHA-256.txt.asc) | 659 B | `other` |
-| [conan-2.34.0-amd64.deb](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-amd64.deb) | 21.8 MiB | `other` |
-| [conan-2.34.0-arm64.deb](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-arm64.deb) | 21.4 MiB | `other` |
-| [conan-2.34.0-linux-aarch64.tgz](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-linux-aarch64.tgz) | 25.9 MiB | `native/linux/arm64` |
-| [conan-2.34.0-linux-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-linux-x86_64.tgz) | 26.2 MiB | `native/linux/x64` |
-| [conan-2.34.0-macos-arm64.tgz](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-macos-arm64.tgz) | 15.0 MiB | `native/darwin/arm64` |
-| [conan-2.34.0-macos-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-macos-x86_64.tgz) | 15.5 MiB | `native/darwin/x64` |
-| [conan-2.34.0-windows-arm64-installer.exe](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-windows-arm64-installer.exe) | 14.2 MiB | `native/win/arm64` |
-| [conan-2.34.0-windows-arm64.zip](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-windows-arm64.zip) | 14.6 MiB | `native/win/arm64` |
-| [conan-2.34.0-windows-i686-installer.exe](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-windows-i686-installer.exe) | 13.3 MiB | `native/win/x64` |
-| [conan-2.34.0-windows-i686.zip](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-windows-i686.zip) | 13.3 MiB | `native/win/x64` |
-| [conan-2.34.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-windows-x86_64-installer.exe) | 14.6 MiB | `native/win/x64` |
-| [conan-2.34.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.34.0/conan-2.34.0-windows-x86_64.zip) | 15.0 MiB | `native/win/x64` |
+| [2.35.0-SHA-256.txt](https://github.com/conan-io/conan/releases/download/2.35.0/2.35.0-SHA-256.txt) | 1.1 KiB | `other` |
+| [2.35.0-SHA-256.txt.asc](https://github.com/conan-io/conan/releases/download/2.35.0/2.35.0-SHA-256.txt.asc) | 659 B | `other` |
+| [conan-2.35.0-amd64.deb](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-amd64.deb) | 21.9 MiB | `other` |
+| [conan-2.35.0-arm64.deb](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-arm64.deb) | 21.4 MiB | `other` |
+| [conan-2.35.0-linux-aarch64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-linux-aarch64.tgz) | 25.9 MiB | `native/linux/arm64` |
+| [conan-2.35.0-linux-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-linux-x86_64.tgz) | 26.2 MiB | `native/linux/x64` |
+| [conan-2.35.0-macos-arm64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-macos-arm64.tgz) | 15.1 MiB | `native/darwin/arm64` |
+| [conan-2.35.0-macos-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-macos-x86_64.tgz) | 15.6 MiB | `native/darwin/x64` |
+| [conan-2.35.0-windows-arm64-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-arm64-installer.exe) | 14.2 MiB | `native/win/arm64` |
+| [conan-2.35.0-windows-arm64.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-arm64.zip) | 14.7 MiB | `native/win/arm64` |
+| [conan-2.35.0-windows-i686-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-i686-installer.exe) | 13.4 MiB | `native/win/x64` |
+| [conan-2.35.0-windows-i686.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-i686.zip) | 13.3 MiB | `native/win/x64` |
+| [conan-2.35.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64-installer.exe) | 14.6 MiB | `native/win/x64` |
+| [conan-2.35.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64.zip) | 15.0 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -93,4 +93,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:15:26Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:46:30Z._
