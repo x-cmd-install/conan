@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1174,
       "digest": "sha256:05bcb8a2cc904ee4ea8e4d0765d8d3210dc42d972cb47007335644447a45c217",
-      "download_count": 42,
+      "download_count": 45,
       "created_at": "2026-11-30T16:05:26Z",
       "updated_at": "2026-11-30T16:05:26Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/2.35.0-SHA-256.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 22938554,
       "digest": "sha256:c84f883e6dd0c402c7ef84b3719b480fd63e934ada5a8dd0792c57db54af3640",
-      "download_count": 77,
+      "download_count": 96,
       "created_at": "2026-11-30T16:04:56Z",
       "updated_at": "2026-11-30T16:04:57Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 22472192,
       "digest": "sha256:b7e94ef2781d823d8ce2a3cbb9090c8d9c8d5767f916d7989284ed36af4542b3",
-      "download_count": 43,
+      "download_count": 50,
       "created_at": "2026-11-30T16:04:58Z",
       "updated_at": "2026-11-30T16:04:59Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-arm64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 27202805,
       "digest": "sha256:d32c3e4d69fa7f300c1a2e45ee0def12b4fac4b4d8e1d7aa8ad6a4e767230305",
-      "download_count": 42,
+      "download_count": 50,
       "created_at": "2026-11-30T16:05:03Z",
       "updated_at": "2026-11-30T16:05:05Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-linux-aarch64.tgz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 27521993,
       "digest": "sha256:686271a6d00cf0f37673c93682d4ef87bbb0c5107997124c24dca912494ef520",
-      "download_count": 646,
+      "download_count": 686,
       "created_at": "2026-11-30T16:05:01Z",
       "updated_at": "2026-11-30T16:05:02Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-linux-x86_64.tgz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 15788018,
       "digest": "sha256:659ba5be052b8b94ba18d46d841d0965e3de324511b6f27f4c1afae77df7381f",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-11-30T16:05:06Z",
       "updated_at": "2026-11-30T16:05:07Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-macos-arm64.tgz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 16313127,
       "digest": "sha256:d792ffb48f2f0a4352fd5c2e1bc8366473e3743d173c219977d22ac1e7dbdda3",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-11-30T16:05:09Z",
       "updated_at": "2026-11-30T16:05:10Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-macos-x86_64.tgz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14870012,
       "digest": "sha256:9ab1dc8574427b425f573c7591dc58362e2f6481c71e4010554a25eab1c9cf00",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-11-30T16:05:23Z",
       "updated_at": "2026-11-30T16:05:24Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-arm64-installer.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 15361938,
       "digest": "sha256:b4688d86a9f149414fb800ab7bd24e98cd0b7ae7e0577c1acc28cf2635976a53",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-30T16:05:21Z",
       "updated_at": "2026-11-30T16:05:22Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-arm64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 14030129,
       "digest": "sha256:69ab9b1528884a2f008447279d02110226136fa6965a2c0a46674efb193e0a22",
-      "download_count": 230,
+      "download_count": 278,
       "created_at": "2026-11-30T16:05:14Z",
       "updated_at": "2026-11-30T16:05:15Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-i686-installer.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 13959981,
       "digest": "sha256:9e9fc647abdd8dab32790256b78e73235e1463f5767c44febb62436ec3b9f2d1",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-30T16:05:12Z",
       "updated_at": "2026-11-30T16:05:13Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-i686.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 15344769,
       "digest": "sha256:427d1c6d7e2027766df56956a0d3904529d232dc55cb59be3ffb228027e5b421",
-      "download_count": 845,
+      "download_count": 1029,
       "created_at": "2026-11-30T16:05:18Z",
       "updated_at": "2026-11-30T16:05:20Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64-installer.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 15727388,
       "digest": "sha256:f2d5b4a5d8c4b38422f8c312fe2776b32adcbb4a8f65c6e571ce741760fd7d4d",
-      "download_count": 653,
+      "download_count": 688,
       "created_at": "2026-11-30T16:05:16Z",
       "updated_at": "2026-11-30T16:05:17Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64.zip"
