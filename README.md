@@ -24,16 +24,6 @@ Total: **170,889** lines of code across **1118** files in the top 5 languages.
 | Dockerfile | 11 | 0 | 0 | 1 |
 | Yaml | 11 | 2 | 0 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.8 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/conan-io/conan>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,565 · **Forks**: 1,145 · **Open issues**: 12,552 · **Contributors**: 449
+- **Stars**: 9,567 · **Forks**: 1,145 · **Open issues**: 12,556 · **Contributors**: 449
 
 ## Totals (cumulative)
 
-- **Releases**: 334 · **Merged PRs**: 6460 · **Open PRs**: 67 · **Closed issues**: 12158 · **Open issues**: 394 · **Commits**: 10088
+- **Releases**: 334 · **Merged PRs**: 6460 · **Open PRs**: 68 · **Closed issues**: 12158 · **Open issues**: 398 · **Commits**: 10088
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 53 | 11 | 25 | 9 | 67 |
-| last60d | 2026-10-07 | 2 | 111 | 18 | 43 | 16 | 131 |
-| 90d | 2026-09-07 | 3 | 147 | 20 | 66 | 17 | 182 |
-| last180d | 2026-06-09 | 9 | 254 | 33 | 159 | 26 | 330 |
-| 360d | 2025-12-11 | 21 | 498 | 41 | 515 | 48 | 648 |
-| last720d | 2024-12-16 | 45 | 1034 | 57 | 1613 | 140 | 1411 |
+| 30d | 2026-11-08 | 1 | 53 | 11 | 25 | 12 | 67 |
+| last60d | 2026-10-09 | 2 | 102 | 18 | 41 | 19 | 131 |
+| 90d | 2026-09-09 | 3 | 144 | 20 | 64 | 20 | 182 |
+| last180d | 2026-06-11 | 9 | 250 | 34 | 155 | 29 | 330 |
+| 360d | 2025-12-13 | 21 | 496 | 42 | 512 | 52 | 648 |
+| last720d | 2024-12-18 | 45 | 1023 | 58 | 1599 | 143 | 1408 |
 
 ## Release assets
 
@@ -93,4 +83,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:03:37Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:42:31Z._

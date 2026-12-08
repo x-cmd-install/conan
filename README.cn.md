@@ -24,16 +24,6 @@ x install conan
 | Dockerfile | 11 | 0 | 0 | 1 |
 | Yaml | 11 | 2 | 0 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.8 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/conan-io/conan>
@@ -48,22 +38,22 @@ x install conan
 
 ## 流行度
 
-- **Star**: 9,565 · **Fork**: 1,145 · **开放 issue**: 12,552 · **贡献者**: 449
+- **Star**: 9,567 · **Fork**: 1,145 · **开放 issue**: 12,556 · **贡献者**: 449
 
 ## 累计统计
 
-- **发布数**: 334 · **已合并 PR**: 6460 · **开放 PR**: 67 · **已关闭 issue**: 12158 · **开放 issue**: 394 · **提交数**: 10088
+- **发布数**: 334 · **已合并 PR**: 6460 · **开放 PR**: 68 · **已关闭 issue**: 12158 · **开放 issue**: 398 · **提交数**: 10088
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 53 | 11 | 25 | 9 | 67 |
-| last60d | 2026-10-07 | 2 | 111 | 18 | 43 | 16 | 131 |
-| 90d | 2026-09-07 | 3 | 147 | 20 | 66 | 17 | 182 |
-| last180d | 2026-06-09 | 9 | 254 | 33 | 159 | 26 | 330 |
-| 360d | 2025-12-11 | 21 | 498 | 41 | 515 | 48 | 648 |
-| last720d | 2024-12-16 | 45 | 1034 | 57 | 1613 | 140 | 1411 |
+| 30d | 2026-11-08 | 1 | 53 | 11 | 25 | 12 | 67 |
+| last60d | 2026-10-09 | 2 | 102 | 18 | 41 | 19 | 131 |
+| 90d | 2026-09-09 | 3 | 144 | 20 | 64 | 20 | 182 |
+| last180d | 2026-06-11 | 9 | 250 | 34 | 155 | 29 | 330 |
+| 360d | 2025-12-13 | 21 | 496 | 42 | 512 | 52 | 648 |
+| last720d | 2024-12-18 | 45 | 1023 | 58 | 1599 | 143 | 1408 |
 
 ## Release 资产
 
@@ -93,4 +83,4 @@ conan 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:03:38Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:42:33Z._
