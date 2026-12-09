@@ -14,15 +14,25 @@ x install conan
 
 ## Code insight
 
-Total: **170,889** lines of code across **1118** files in the top 5 languages.
+Total: **170,995** lines of code across **1119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 170,817 | 7,474 | 24,186 | 1113 |
+| Python | 170,923 | 7,486 | 24,205 | 1114 |
 | MsBuild | 25 | 0 | 0 | 2 |
 | ForgeConfig | 12 | 0 | 1 | 1 |
 | Dockerfile | 11 | 0 | 0 | 1 |
 | Yaml | 11 | 2 | 0 | 1 |
+
+## OpenSSF Scorecard
+
+Overall score: **5.7 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -33,27 +43,27 @@ Total: **170,889** lines of code across **1118** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.35.0` (2026-11-30)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-09
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 9,567 · **Forks**: 1,145 · **Open issues**: 12,556 · **Contributors**: 449
+- **Stars**: 9,567 · **Forks**: 1,145 · **Open issues**: 12,560 · **Contributors**: 449
 
 ## Totals (cumulative)
 
-- **Releases**: 334 · **Merged PRs**: 6460 · **Open PRs**: 68 · **Closed issues**: 12158 · **Open issues**: 398 · **Commits**: 10088
+- **Releases**: 334 · **Merged PRs**: 6464 · **Open PRs**: 70 · **Closed issues**: 12159 · **Open issues**: 401 · **Commits**: 10092
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 53 | 11 | 25 | 12 | 67 |
-| last60d | 2026-10-09 | 2 | 102 | 18 | 41 | 19 | 131 |
-| 90d | 2026-09-09 | 3 | 144 | 20 | 64 | 20 | 182 |
-| last180d | 2026-06-11 | 9 | 250 | 34 | 155 | 29 | 330 |
-| 360d | 2025-12-13 | 21 | 496 | 42 | 512 | 52 | 648 |
-| last720d | 2024-12-18 | 45 | 1023 | 58 | 1599 | 143 | 1408 |
+| 30d | 2026-11-09 | 1 | 57 | 13 | 25 | 16 | 71 |
+| last60d | 2026-10-10 | 2 | 104 | 20 | 41 | 23 | 135 |
+| 90d | 2026-09-10 | 3 | 144 | 22 | 63 | 24 | 186 |
+| last180d | 2026-06-12 | 9 | 253 | 36 | 154 | 33 | 334 |
+| 360d | 2025-12-14 | 21 | 500 | 44 | 511 | 56 | 652 |
+| last720d | 2024-12-19 | 43 | 1024 | 60 | 1594 | 147 | 1400 |
 
 ## Release assets
 
@@ -83,4 +93,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:42:31Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:37:35Z._
