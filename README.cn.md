@@ -38,7 +38,7 @@ x install conan
 
 ## 流行度
 
-- **Star**: 9,567 · **Fork**: 1,146 · **开放 issue**: 12,566 · **贡献者**: 449
+- **Star**: 9,567 · **Fork**: 1,145 · **开放 issue**: 12,566 · **贡献者**: 449
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install conan
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 62 | 11 | 31 | 13 | 82 |
-| last60d | 2026-10-13 | 2 | 108 | 21 | 48 | 20 | 146 |
-| 90d | 2026-09-13 | 3 | 150 | 23 | 70 | 22 | 197 |
-| last180d | 2026-06-15 | 8 | 261 | 35 | 161 | 31 | 345 |
-| 360d | 2025-12-17 | 20 | 503 | 43 | 511 | 54 | 663 |
-| last720d | 2024-12-22 | 43 | 1031 | 59 | 1601 | 144 | 1407 |
+| 30d | 2026-11-13 | 1 | 61 | 11 | 29 | 13 | 51 |
+| last60d | 2026-10-14 | 2 | 108 | 21 | 48 | 20 | 135 |
+| 90d | 2026-09-14 | 3 | 150 | 23 | 70 | 22 | 196 |
+| last180d | 2026-06-16 | 8 | 260 | 35 | 161 | 31 | 334 |
+| 360d | 2025-12-18 | 20 | 501 | 43 | 510 | 54 | 657 |
+| last720d | 2024-12-23 | 43 | 1028 | 59 | 1601 | 144 | 1407 |
 
 ## Release 资产
 
@@ -74,6 +74,17 @@ x install conan
 | [conan-2.35.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64-installer.exe) | 14.6 MiB | `native/win/x64` |
 | [conan-2.35.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64.zip) | 15.0 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/conan) 上共有 **330** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**26** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.35.0` | ✅ latest |
+| Fedora rawhide | `2.35.0` | ✅ latest |
+| Nix unstable | `2.32.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.33.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 conan 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `conan` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +94,4 @@ conan 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:18:34Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:43:36Z._
