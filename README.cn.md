@@ -14,11 +14,11 @@ x install conan
 
 ## 代码洞察
 
-合计: **172,654** 行代码（覆盖前 5 种语言、共 **1127** 个文件）。
+合计: **172,920** 行代码（覆盖前 5 种语言、共 **1127** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 172,582 | 7,532 | 24,484 | 1122 |
+| Python | 172,848 | 7,535 | 24,497 | 1122 |
 | MsBuild | 25 | 0 | 0 | 2 |
 | ForgeConfig | 12 | 0 | 1 | 1 |
 | Dockerfile | 11 | 0 | 0 | 1 |
@@ -42,47 +42,47 @@ x install conan
 
 ## 发布
 
-- **最新版本**: `2.35.0` (2026-11-30)
-- **最近提交**: 2026-12-19
+- **最新版本**: `2.36.0` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 9,572 · **Fork**: 1,144 · **开放 issue**: 12,576 · **贡献者**: 450
+- **Star**: 9,572 · **Fork**: 1,145 · **开放 issue**: 12,577 · **贡献者**: 450
 
 ## 累计统计
 
-- **发布数**: 334 · **已合并 PR**: 6498 · **开放 PR**: 78 · **已关闭 issue**: 12176 · **开放 issue**: 400 · **提交数**: 10126
+- **发布数**: 335 · **已合并 PR**: 6502 · **开放 PR**: 77 · **已关闭 issue**: 12177 · **开放 issue**: 400 · **提交数**: 10132
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 57 | 18 | 22 | 13 | 67 |
-| last60d | 2026-10-22 | 2 | 122 | 30 | 51 | 20 | 135 |
-| 90d | 2026-09-22 | 3 | 169 | 32 | 73 | 24 | 206 |
-| last180d | 2026-06-24 | 8 | 275 | 43 | 156 | 32 | 342 |
-| 360d | 2025-12-26 | 20 | 520 | 52 | 510 | 54 | 684 |
-| last720d | 2024-12-31 | 43 | 1046 | 68 | 1596 | 144 | 1422 |
+| 30d | 2026-11-22 | 2 | 61 | 17 | 22 | 14 | 73 |
+| last60d | 2026-10-23 | 3 | 121 | 29 | 51 | 18 | 141 |
+| 90d | 2026-09-23 | 4 | 173 | 31 | 73 | 24 | 212 |
+| last180d | 2026-06-25 | 9 | 278 | 42 | 156 | 32 | 348 |
+| 360d | 2025-12-27 | 21 | 524 | 51 | 511 | 54 | 690 |
+| last720d | 2025-01-01 | 44 | 1050 | 67 | 1597 | 144 | 1428 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [2.35.0-SHA-256.txt](https://github.com/conan-io/conan/releases/download/2.35.0/2.35.0-SHA-256.txt) | 1.1 KiB | `other` |
-| [2.35.0-SHA-256.txt.asc](https://github.com/conan-io/conan/releases/download/2.35.0/2.35.0-SHA-256.txt.asc) | 659 B | `other` |
-| [conan-2.35.0-amd64.deb](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-amd64.deb) | 21.9 MiB | `other` |
-| [conan-2.35.0-arm64.deb](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-arm64.deb) | 21.4 MiB | `other` |
-| [conan-2.35.0-linux-aarch64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-linux-aarch64.tgz) | 25.9 MiB | `native/linux/arm64` |
-| [conan-2.35.0-linux-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-linux-x86_64.tgz) | 26.2 MiB | `native/linux/x64` |
-| [conan-2.35.0-macos-arm64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-macos-arm64.tgz) | 15.1 MiB | `native/darwin/arm64` |
-| [conan-2.35.0-macos-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-macos-x86_64.tgz) | 15.6 MiB | `native/darwin/x64` |
-| [conan-2.35.0-windows-arm64-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-arm64-installer.exe) | 14.2 MiB | `native/win/arm64` |
-| [conan-2.35.0-windows-arm64.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-arm64.zip) | 14.7 MiB | `native/win/arm64` |
-| [conan-2.35.0-windows-i686-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-i686-installer.exe) | 13.4 MiB | `native/win/x64` |
-| [conan-2.35.0-windows-i686.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-i686.zip) | 13.3 MiB | `native/win/x64` |
-| [conan-2.35.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64-installer.exe) | 14.6 MiB | `native/win/x64` |
-| [conan-2.35.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.35.0/conan-2.35.0-windows-x86_64.zip) | 15.0 MiB | `native/win/x64` |
+| [2.36.0-SHA-256.txt](https://github.com/conan-io/conan/releases/download/2.36.0/2.36.0-SHA-256.txt) | 1.1 KiB | `other` |
+| [2.36.0-SHA-256.txt.asc](https://github.com/conan-io/conan/releases/download/2.36.0/2.36.0-SHA-256.txt.asc) | 659 B | `other` |
+| [conan-2.36.0-amd64.deb](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-amd64.deb) | 21.9 MiB | `other` |
+| [conan-2.36.0-arm64.deb](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-arm64.deb) | 21.4 MiB | `other` |
+| [conan-2.36.0-linux-aarch64.tgz](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-linux-aarch64.tgz) | 26.0 MiB | `native/linux/arm64` |
+| [conan-2.36.0-linux-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-linux-x86_64.tgz) | 26.3 MiB | `native/linux/x64` |
+| [conan-2.36.0-macos-arm64.tgz](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-macos-arm64.tgz) | 15.1 MiB | `native/darwin/arm64` |
+| [conan-2.36.0-macos-x86_64.tgz](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-macos-x86_64.tgz) | 15.6 MiB | `native/darwin/x64` |
+| [conan-2.36.0-windows-arm64-installer.exe](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-arm64-installer.exe) | 12.0 MiB | `native/win/arm64` |
+| [conan-2.36.0-windows-arm64.zip](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-arm64.zip) | 12.4 MiB | `native/win/arm64` |
+| [conan-2.36.0-windows-i686-installer.exe](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-i686-installer.exe) | 11.2 MiB | `native/win/x64` |
+| [conan-2.36.0-windows-i686.zip](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-i686.zip) | 11.1 MiB | `native/win/x64` |
+| [conan-2.36.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64-installer.exe) | 12.5 MiB | `native/win/x64` |
+| [conan-2.36.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64.zip) | 12.8 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -93,4 +93,4 @@ conan 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:14:03Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:00:38Z._
