@@ -14,11 +14,11 @@ x install conan
 
 ## Code insight
 
-Total: **172,920** lines of code across **1127** files in the top 5 languages.
+Total: **172,955** lines of code across **1127** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 172,848 | 7,535 | 24,497 | 1122 |
+| Python | 172,883 | 7,538 | 24,501 | 1122 |
 | MsBuild | 25 | 0 | 0 | 2 |
 | ForgeConfig | 12 | 0 | 1 | 1 |
 | Dockerfile | 11 | 0 | 0 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.36.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 9,571 · **Forks**: 1,145 · **Open issues**: 12,577 · **Contributors**: 450
+- **Stars**: 9,571 · **Forks**: 1,146 · **Open issues**: 12,580 · **Contributors**: 450
 
 ## Totals (cumulative)
 
-- **Releases**: 335 · **Merged PRs**: 6502 · **Open PRs**: 77 · **Closed issues**: 12177 · **Open issues**: 400 · **Commits**: 10132
+- **Releases**: 335 · **Merged PRs**: 6503 · **Open PRs**: 79 · **Closed issues**: 12177 · **Open issues**: 403 · **Commits**: 10133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 61 | 17 | 22 | 14 | 73 |
-| last60d | 2026-10-24 | 3 | 121 | 29 | 51 | 18 | 141 |
-| 90d | 2026-09-24 | 4 | 171 | 31 | 73 | 24 | 212 |
-| last180d | 2026-06-26 | 9 | 275 | 40 | 153 | 31 | 348 |
-| 360d | 2025-12-28 | 21 | 524 | 51 | 511 | 54 | 690 |
-| last720d | 2025-01-02 | 44 | 1050 | 67 | 1597 | 143 | 1428 |
+| 30d | 2026-11-24 | 2 | 60 | 19 | 22 | 17 | 74 |
+| last60d | 2026-10-25 | 3 | 122 | 31 | 51 | 21 | 142 |
+| 90d | 2026-09-25 | 4 | 169 | 33 | 73 | 27 | 213 |
+| last180d | 2026-06-27 | 9 | 276 | 42 | 153 | 34 | 349 |
+| 360d | 2025-12-29 | 21 | 524 | 53 | 511 | 57 | 691 |
+| last720d | 2025-01-03 | 44 | 1051 | 69 | 1597 | 146 | 1429 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:37:16Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:42:43Z._
