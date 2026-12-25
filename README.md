@@ -14,11 +14,11 @@ x install conan
 
 ## Code insight
 
-Total: **172,955** lines of code across **1127** files in the top 5 languages.
+Total: **172,960** lines of code across **1127** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 172,883 | 7,538 | 24,501 | 1122 |
+| Python | 172,888 | 7,538 | 24,501 | 1122 |
 | MsBuild | 25 | 0 | 0 | 2 |
 | ForgeConfig | 12 | 0 | 1 | 1 |
 | Dockerfile | 11 | 0 | 0 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.36.0` (2026-12-21)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 14
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 335 · **Merged PRs**: 6503 · **Open PRs**: 79 · **Closed issues**: 12177 · **Open issues**: 403 · **Commits**: 10133
+- **Releases**: 335 · **Merged PRs**: 6504 · **Open PRs**: 81 · **Closed issues**: 12177 · **Open issues**: 403 · **Commits**: 10134
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 60 | 19 | 22 | 17 | 74 |
-| last60d | 2026-10-25 | 3 | 122 | 31 | 51 | 21 | 142 |
-| 90d | 2026-09-25 | 4 | 169 | 33 | 73 | 27 | 213 |
-| last180d | 2026-06-27 | 9 | 276 | 42 | 153 | 34 | 349 |
-| 360d | 2025-12-29 | 21 | 524 | 53 | 511 | 57 | 691 |
-| last720d | 2025-01-03 | 44 | 1051 | 69 | 1597 | 146 | 1429 |
+| 30d | 2026-11-25 | 2 | 58 | 21 | 18 | 17 | 75 |
+| last60d | 2026-10-26 | 3 | 119 | 32 | 51 | 21 | 143 |
+| 90d | 2026-09-26 | 4 | 170 | 35 | 73 | 27 | 214 |
+| last180d | 2026-06-28 | 9 | 277 | 43 | 153 | 33 | 350 |
+| 360d | 2025-12-30 | 21 | 525 | 54 | 510 | 56 | 692 |
+| last720d | 2025-01-04 | 44 | 1052 | 71 | 1596 | 146 | 1430 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:42:43Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:51:55Z._
