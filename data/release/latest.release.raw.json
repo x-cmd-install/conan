@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 22954966,
       "digest": "sha256:1845a5af37e4b0118d8ff9087694c7ccd0f65a467adc72f01775bac2f1d70aa7",
-      "download_count": 64,
+      "download_count": 73,
       "created_at": "2026-12-21T12:24:42Z",
       "updated_at": "2026-12-21T12:24:43Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 22488894,
       "digest": "sha256:61377805724f1f1d0e6efed910426866cbcdd3f512b4173935a3ed4069992e4e",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-12-21T12:24:45Z",
       "updated_at": "2026-12-21T12:24:48Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-arm64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 27536038,
       "digest": "sha256:4dd3ecd493df1deb5cceb3ff782bf45e618baaa13015bd1f8a3a1fd48763ac91",
-      "download_count": 201,
+      "download_count": 248,
       "created_at": "2026-12-21T12:24:49Z",
       "updated_at": "2026-12-21T12:24:51Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-linux-x86_64.tgz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 15805074,
       "digest": "sha256:b1c05f813858c3f3d3b427edc3717732d9c84284f6c9c5e93badccc9acbea5df",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-21T12:24:56Z",
       "updated_at": "2026-12-21T12:25:00Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-macos-arm64.tgz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 12589411,
       "digest": "sha256:80c1f71b2b1a5b50f41175ce4ca60dcdd73aae24ebd05c8923de6d8ca99bbf5e",
-      "download_count": 23,
+      "download_count": 26,
       "created_at": "2026-12-21T12:25:22Z",
       "updated_at": "2026-12-21T12:25:23Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-arm64-installer.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 13044973,
       "digest": "sha256:0b2654315d2f428ebeff72c7371ceda2f38b199221b07bc8ac3627f3526ae28d",
-      "download_count": 12,
+      "download_count": 22,
       "created_at": "2026-12-21T12:25:19Z",
       "updated_at": "2026-12-21T12:25:20Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-arm64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 11747598,
       "digest": "sha256:267919289ee93fdbb9741b8fbd43751c5036349ed6baebb026db1a4814e54cf2",
-      "download_count": 157,
+      "download_count": 182,
       "created_at": "2026-12-21T12:25:08Z",
       "updated_at": "2026-12-21T12:25:11Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-i686-installer.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 11642312,
       "digest": "sha256:02b8e4858e8c7cdcbf2bb17d35f36601c11f17b8583cbedf4c2dbce14701f459",
-      "download_count": 23,
+      "download_count": 26,
       "created_at": "2026-12-21T12:25:05Z",
       "updated_at": "2026-12-21T12:25:06Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-i686.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 13061140,
       "digest": "sha256:0d67ea28bcd7b04e6fb71e479294ba04988d3af52ecc736085142b244c5c834a",
-      "download_count": 746,
+      "download_count": 845,
       "created_at": "2026-12-21T12:25:17Z",
       "updated_at": "2026-12-21T12:25:18Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64-installer.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 13408195,
       "digest": "sha256:300fc4641bf6653647a8020be9bb16f24a3ea7d567dd80249b4de6f32a355b90",
-      "download_count": 424,
+      "download_count": 503,
       "created_at": "2026-12-21T12:25:12Z",
       "updated_at": "2026-12-21T12:25:15Z",
       "browser_download_url": "https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64.zip"
