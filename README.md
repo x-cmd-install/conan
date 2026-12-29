@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,573 · **Forks**: 1,149 · **Open issues**: 12,582 · **Contributors**: 450
+- **Stars**: 9,575 · **Forks**: 1,148 · **Open issues**: 12,583 · **Contributors**: 450
 
 ## Totals (cumulative)
 
-- **Releases**: 335 · **Merged PRs**: 6504 · **Open PRs**: 82 · **Closed issues**: 12177 · **Open issues**: 405 · **Commits**: 10134
+- **Releases**: 335 · **Merged PRs**: 6504 · **Open PRs**: 83 · **Closed issues**: 12177 · **Open issues**: 406 · **Commits**: 10134
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 54 | 22 | 17 | 17 | 54 |
-| last60d | 2026-10-29 | 2 | 109 | 30 | 48 | 23 | 127 |
-| 90d | 2026-09-29 | 4 | 164 | 36 | 71 | 29 | 198 |
-| last180d | 2026-07-01 | 8 | 272 | 44 | 151 | 35 | 349 |
-| 360d | 2026-01-02 | 21 | 523 | 55 | 508 | 57 | 690 |
-| last720d | 2025-01-07 | 44 | 1052 | 72 | 1596 | 147 | 1430 |
+| 30d | 2026-11-29 | 2 | 54 | 23 | 17 | 18 | 54 |
+| last60d | 2026-10-30 | 2 | 104 | 29 | 48 | 24 | 127 |
+| 90d | 2026-09-30 | 3 | 163 | 37 | 70 | 30 | 198 |
+| last180d | 2026-07-02 | 8 | 270 | 44 | 148 | 36 | 349 |
+| 360d | 2026-01-03 | 21 | 523 | 56 | 508 | 58 | 690 |
+| last720d | 2025-01-08 | 44 | 1052 | 73 | 1592 | 148 | 1430 |
 
 ## Release assets
 
@@ -84,6 +84,17 @@ Lowest-scoring checks:
 | [conan-2.36.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64-installer.exe) | 12.5 MiB | `native/win/x64` |
 | [conan-2.36.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64.zip) | 12.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **333** distros on [repology.org](https://repology.org/project/conan). **6** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.36.0` | ✅ latest |
+| Fedora rawhide | `2.35.0` | ⚠️ outdated |
+| Nix unstable | `2.32.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.33.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `conan` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +104,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:23:41Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:42Z._
