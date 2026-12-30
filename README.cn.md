@@ -43,27 +43,27 @@ x install conan
 ## 发布
 
 - **最新版本**: `2.36.0` (2026-12-21)
-- **最近提交**: 2026-12-24
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 9,575 · **Fork**: 1,148 · **开放 issue**: 12,583 · **贡献者**: 450
+- **Star**: 9,576 · **Fork**: 1,149 · **开放 issue**: 12,583 · **贡献者**: 450
 
 ## 累计统计
 
-- **发布数**: 335 · **已合并 PR**: 6504 · **开放 PR**: 83 · **已关闭 issue**: 12177 · **开放 issue**: 406 · **提交数**: 10134
+- **发布数**: 335 · **已合并 PR**: 6505 · **开放 PR**: 91 · **已关闭 issue**: 12177 · **开放 issue**: 406 · **提交数**: 10135
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 54 | 23 | 17 | 18 | 54 |
-| last60d | 2026-10-30 | 2 | 104 | 29 | 48 | 24 | 127 |
-| 90d | 2026-09-30 | 3 | 163 | 37 | 70 | 30 | 198 |
-| last180d | 2026-07-02 | 8 | 270 | 44 | 148 | 36 | 349 |
-| 360d | 2026-01-03 | 21 | 523 | 56 | 508 | 58 | 690 |
-| last720d | 2025-01-08 | 44 | 1052 | 73 | 1592 | 148 | 1430 |
+| 30d | 2026-11-30 | 2 | 52 | 31 | 16 | 18 | 55 |
+| last60d | 2026-10-31 | 2 | 105 | 37 | 48 | 24 | 128 |
+| 90d | 2026-10-01 | 3 | 160 | 45 | 69 | 30 | 199 |
+| last180d | 2026-07-03 | 8 | 271 | 52 | 148 | 36 | 350 |
+| 360d | 2026-01-04 | 21 | 524 | 64 | 506 | 57 | 691 |
+| last720d | 2025-01-09 | 44 | 1051 | 81 | 1588 | 148 | 1431 |
 
 ## Release 资产
 
@@ -84,17 +84,6 @@ x install conan
 | [conan-2.36.0-windows-x86_64-installer.exe](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64-installer.exe) | 12.5 MiB | `native/win/x64` |
 | [conan-2.36.0-windows-x86_64.zip](https://github.com/conan-io/conan/releases/download/2.36.0/conan-2.36.0-windows-x86_64.zip) | 12.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/conan) 上共有 **333** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**29** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.36.0` | ✅ latest |
-| Fedora rawhide | `2.35.0` | ⚠️ outdated |
-| Nix unstable | `2.32.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.33.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 conan 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `conan` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +93,4 @@ conan 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:44:43Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:06:10Z._
