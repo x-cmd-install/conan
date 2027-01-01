@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,578 · **Forks**: 1,150 · **Open issues**: 12,584 · **Contributors**: 450
+- **Stars**: 9,578 · **Forks**: 1,151 · **Open issues**: 12,586 · **Contributors**: 450
 
 ## Totals (cumulative)
 
-- **Releases**: 335 · **Merged PRs**: 6505 · **Open PRs**: 92 · **Closed issues**: 12177 · **Open issues**: 407 · **Commits**: 10135
+- **Releases**: 335 · **Merged PRs**: 6505 · **Open PRs**: 94 · **Closed issues**: 12177 · **Open issues**: 409 · **Commits**: 10135
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 52 | 31 | 16 | 19 | 55 |
-| last60d | 2026-11-01 | 2 | 105 | 38 | 48 | 25 | 128 |
-| 90d | 2026-10-02 | 3 | 159 | 45 | 69 | 31 | 199 |
-| last180d | 2026-07-04 | 8 | 271 | 53 | 148 | 37 | 350 |
-| 360d | 2026-01-05 | 21 | 524 | 65 | 505 | 58 | 691 |
-| last720d | 2025-01-10 | 44 | 1049 | 82 | 1583 | 149 | 1428 |
+| 30d | 2026-12-02 | 1 | 50 | 32 | 15 | 20 | 55 |
+| last60d | 2026-11-02 | 2 | 105 | 40 | 47 | 27 | 128 |
+| 90d | 2026-10-03 | 3 | 159 | 47 | 69 | 33 | 199 |
+| last180d | 2026-07-05 | 8 | 271 | 55 | 148 | 39 | 350 |
+| 360d | 2026-01-06 | 21 | 524 | 67 | 504 | 60 | 691 |
+| last720d | 2025-01-11 | 44 | 1049 | 84 | 1583 | 151 | 1428 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:09:41Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:50:59Z._
