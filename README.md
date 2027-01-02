@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 50 | 32 | 15 | 20 | 55 |
-| last60d | 2026-11-02 | 2 | 105 | 40 | 47 | 27 | 128 |
-| 90d | 2026-10-03 | 3 | 159 | 47 | 69 | 33 | 199 |
-| last180d | 2026-07-05 | 8 | 271 | 55 | 148 | 39 | 350 |
-| 360d | 2026-01-06 | 21 | 524 | 67 | 504 | 60 | 691 |
-| last720d | 2025-01-11 | 44 | 1049 | 84 | 1583 | 151 | 1428 |
+| 30d | 2026-12-03 | 1 | 45 | 32 | 15 | 19 | 55 |
+| last60d | 2026-11-03 | 2 | 104 | 40 | 46 | 27 | 128 |
+| 90d | 2026-10-04 | 3 | 159 | 47 | 69 | 33 | 199 |
+| last180d | 2026-07-06 | 8 | 270 | 55 | 144 | 39 | 350 |
+| 360d | 2026-01-07 | 21 | 521 | 67 | 503 | 60 | 691 |
+| last720d | 2025-01-12 | 44 | 1048 | 84 | 1582 | 151 | 1428 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for conan lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:50:59Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:07:39Z._
